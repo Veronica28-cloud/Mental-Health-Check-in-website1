@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* Bright happy background */
+body {
+  background: linear-gradient(135deg, #7cf5ef, #ffe433);
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+}
+
+/* Main container */
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* Title */
+h2 {
+  text-align: center;
+  color: #3a2c00;
+  font-size: 28px;
+}
+
+/* Welcome text */
+.welcome {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 15px;
+}
+
+/* Section cards */
+.card {
+  background: white;
+  padding: 18px;
+  border-radius: 15px;
+  margin: 15px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 8px;
+  background: #ff8c00;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e67600;
+}
+
+/* Logout button */
+.logout-btn {
+  background: #444;
+}
+
+.logout-btn:hover {
+  background: #222;
+}
+
+/* Mood history list */
+#moodHistory {
+  list-style: none;
+  padding: 0;
+}
+
+#moodHistory li {
+  background: #fff3cd;
+  padding: 8px;
+  margin: 5px 0;
+  border-radius: 6px;
+}
+
+/* AI responses */
+#aiResponse, #aiChatResponse {
+  margin-top: 10px;
+  padding: 10px;
+  background: #e7f9ff;
+  border-radius: 8px;
+}
+
+/* Emergency section */
+.helplines {
+  background: #ffe5e5;
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* Goodbye text */
+.goodbye {
+  text-align: center;
+  margin-top: 15px;
+  font-style: italic;
+  color: #333;
+}
+
+.affirmation {
+  background: #fff8dc;
+  border-left: 6px solid #ff9800;
+  font-size: 18px;
+  text-align: center;
+}
+
+.affirmation p {
+  margin-top: 10px;
+  font-weight: 500;
+}
+.suggestions {
+  background: #fff3e0;
+  border-left: 6px solid #ff7043;
+}
+
+.suggestions ul {
+  padding-left: 20px;
+}
+
+.suggestions li {
+  margin-bottom: 8px;
+}
+
+.logout-btn {
+  background: #ff7043;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  float: right;
+  margin-bottom: 10px;
+}
+
+.logout-btn:hover {
+  background: #e64a19;
+}
+.emergency-box {
+  margin: 20px 0;
+  padding: 15px;
+  border-radius: 12px;
+  background: #fff3e0;
+}
+
+.panic-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  font-size: 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.panic-btn:hover {
+  background: darkred;
+}
+
+#emergencyInfo {
+  margin-top: 15px;
+  font-size: 16px;
+}

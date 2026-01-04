@@ -1,0 +1,98 @@
+<!DOCTYPE html> 
+<html> 
+<head>
+ <title>Mental Health Check-in</title> 
+<link rel="stylesheet" href="style .css">
+ </head>
+
+ <body>
+ <div class = "container">
+ <h2>Your Mental Health Space 🌈</h2>
+ <div class="welcome">
+       Welcome! We’re really glad you’re here 💛  
+      This space is just for you — to check in, breathe, and feel heard.  
+      No judgment. No pressure. Just you. 🌈
+    </div>
+<div class="card affirmation">
+  <h3>🌞 Today’s Affirmation</h3>
+  <p id="affirmationText"></p>
+</div>
+
+ <div id="auth"> 
+<input type="email" id="email" placeholder="Email">
+ <input type="password" id="password" placeholder="Password">
+ <button onclick="signUp()">Sign Up</button>
+<button onclick="login()">Login</button> 
+</div> 
+
+<div id="moodSection" style="display:none;">
+
+<h3>How are you feeling today?
+</h3> <select id="mood">
+ <option>Happy</option>
+ <option>Okay</option>
+ <option>Sad</option> 
+<option>Anxious</option> 
+<option>Angry</option> 
+</select> 
+<button onclick="saveMood()">Submit</button> 
+<p id="aiResponse"></p>
+<div class="card suggestions">
+  <h3>🌱 Gentle Suggestions for You</h3>
+  <ul id="moodTips"></ul>
+</div>
+
+
+ <h3>Your Mood History</h3> 
+<ul id="moodHistory"></ul> 
+
+<h3>Mood Chart</h3> 
+<canvas id="moodChart"></canvas> 
+<div class="emergency-box">
+  <button class="panic-btn" onclick="needHelpNow()">
+    🚨 I NEED HELP NOW
+  </button>
+
+  <div id="emergencyInfo" style="display:none;">
+    <p>💛 You are NOT alone.</p>
+    <p>📞 <strong>Suicide Helpline (India):</strong> 9152987821</p>
+    <p>📞 <strong>Child Helpline:</strong> 1098</p>
+    <p id="trustedAlert"></p>
+  </div>
+</div>
+
+<h3>Emergency Help</h3> 
+<div class="helplines">
+ <p>📞 <strong>Suicide Helpline (India):</strong> 9152987821</p>
+ <p>📞 <strong>Child Helpline:</strong> 1098</p> 
+
+<h4>Trusted Contact</h4> 
+<input type="text" id="trustedName" placeholder="Name"> 
+<input type="tel" id="trustedNumber" placeholder="Phone Number">
+ <button onclick="saveTrustedContact()">Save Contact</button> 
+
+<p id="savedContact"></p>
+ </div>
+ <h3>Talk to AI Assistant 🤖</h3>
+ <div class="chatbox">
+ <input type="text" id="userMessage" placeholder="Type how you feel..."> 
+<button onclick="talkToAI()">Send</button> 
+<p id="aiChatResponse"></p> 
+</div>
+
+<h3>Calendar</h3> 
+<input type="date" id="moodDate"> 
+<p id="selectedDate"></p>  
+ <button class="logout-btn" onclick="logout()">Logout</button>
+<p id="goodbyeMsg"></p>
+</div> 
+</div>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script> 
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script> 
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script> 
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script> 
+<script src="app .js"></script> 
+</body> 
+</html> 
+</div> 
+</body>
